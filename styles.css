@@ -1,0 +1,36 @@
+* {
+  padding: 0px;
+  margin: 0px;
+  box-sizing: content-box;
+}
+
+.box {
+  display: flex;
+  flex-wrap: wrap;
+  width: 100vw;
+  height: 100vh;
+  background-color: skyblue;
+  gap: 10px;
+  align-items: flex-start;
+}
+
+.box > div {
+  width: 16px;
+  height: 16px;
+  background-color: beige;
+  border: 1px solid blue;
+  box-sizing: border-box;
+}
+
+.box-button {
+  display: flex;
+  justify-content: center;
+  padding: 10px;
+  background-color: lightgreen;
+}
+.button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100px;
+}
